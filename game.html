@@ -682,6 +682,89 @@ button:focus-visible{outline-color:#ff6272!important;box-shadow:0 0 0 3px #f42c4
 #versionIndicator{border-color:#b13749!important;background:#160c12ee!important;color:#ffe4e8!important}
 @media(prefers-reduced-motion:reduce){button:not(.touch button):not(.face button){transition:none!important}}
 </style>
+<style id="avf-ultra-aggressive-theme">
+:root{--ultra-ink:#090711;--ultra-panel:#151321;--ultra-purple:#a349ff;--ultra-cyan:#28e5ff;--ultra-lime:#c9ff39;--ultra-orange:#ff7b24;--ultra-pink:#ff3ba7;--ultra-bone:#f7efff}
+body{background:radial-gradient(ellipse at 12% -8%,#48176a 0,transparent 38%),radial-gradient(ellipse at 93% 4%,#773116 0,transparent 30%),radial-gradient(ellipse at 52% 110%,#083e48 0,transparent 37%),#080811!important;color:var(--ultra-bone)!important}
+.arena{border:2px solid transparent!important;background-color:#08080f!important;background-image:linear-gradient(#08080f,#08080f),linear-gradient(115deg,var(--ultra-cyan),var(--ultra-purple) 28%,var(--ultra-pink) 54%,var(--ultra-orange) 78%,var(--ultra-lime))!important;background-origin:border-box!important;background-clip:padding-box,border-box!important;box-shadow:0 0 0 2px #07070b,0 0 22px #a349ff36,0 0 36px #28e5ff1c,0 12px 36px #000d!important}
+.arena:after{background:repeating-linear-gradient(0deg,#0000 0 3px,#130d232b 3px 4px),radial-gradient(ellipse at 52% 48%,transparent 45%,#09061299 100%)!important;box-shadow:inset 0 0 32px #05040bbd,inset 0 0 0 1px #b467ff2d!important}
+header{border-bottom:1px solid #a349ff66!important}header strong{color:#fff!important;letter-spacing:.15em!important;text-shadow:0 0 12px #b746ff77,2px 2px #090711!important}header strong span{color:var(--ultra-cyan)!important}
+.overlay{background:linear-gradient(130deg,#090711e8,#190a22df 38%,#24100fde 69%,#07171be8)!important}
+.overlay>div{position:relative!important;isolation:isolate;background:linear-gradient(125deg,#171020f7,#111420f7 48%,#1c1116f7)!important;border:1px solid transparent!important;border-image:linear-gradient(115deg,var(--ultra-cyan),var(--ultra-purple),var(--ultra-pink),var(--ultra-orange),var(--ultra-lime)) 1!important;box-shadow:inset 0 1px #ffffff15,0 10px 28px #000b,0 0 22px #9a43ff25!important}
+.overlay h1{color:#fff!important;text-shadow:0 0 10px #b641ff83,2px 2px #07050a,0 3px #351049!important;letter-spacing:.04em!important}
+.overlay p{color:#e5dcef!important}
+/* Menu buttons: each mode gets its own combat color rather than a red-only recolor. */
+.arena:has(#overlay[data-mode="intro"]) #overlay>div{background:linear-gradient(125deg,#191022f8,#10131df8 48%,#1d1218f8)!important;border:1px solid #9644df!important;border-top:3px solid transparent!important;border-image:linear-gradient(90deg,var(--ultra-cyan),var(--ultra-purple),var(--ultra-pink),var(--ultra-orange)) 1!important;box-shadow:0 0 0 2px #090711,0 0 24px #9a43ff34,0 0 20px #ff7b2420!important}
+.arena:has(#overlay[data-mode="intro"]) #heading{color:#fff!important;text-shadow:0 0 15px #b244ff77,0 2px #151020!important}
+.arena:has(#overlay[data-mode="intro"]) #go,.arena:has(#overlay[data-mode="intro"]) #settingsBtn,.arena:has(#overlay[data-mode="intro"]) #vipBtn,.arena:has(#overlay[data-mode="intro"]) #onlineBtn,.arena:has(#overlay[data-mode="intro"]) #installAppBtn{clip-path:polygon(9px 0,100% 0,100% calc(100% - 8px),calc(100% - 9px) 100%,0 100%,0 9px)!important;border:1px solid #ffffff6b!important;border-bottom:3px solid #07060b!important;border-radius:0!important;box-shadow:inset 0 1px #ffffff47,0 0 12px #a349ff33!important;text-transform:uppercase;letter-spacing:.065em;font-weight:1000}
+.arena:has(#overlay[data-mode="intro"]) #go{background:linear-gradient(120deg,#ff9b27,#ff3e57 48%,#b21978)!important;color:#fff!important;text-shadow:0 1px 3px #370b23!important;box-shadow:inset 0 1px #fff8,0 0 14px #ff3b7c66!important}
+.arena:has(#overlay[data-mode="intro"]) #settingsBtn{background:linear-gradient(130deg,#28475b,#252142 54%,#161522)!important;color:#e8faff!important;border-color:#55d8f6!important}
+.arena:has(#overlay[data-mode="intro"]) #vipBtn{background:linear-gradient(120deg,#816028,#504028 45%,#30213a)!important;color:#fff2a3!important;border-color:#ffe378!important;box-shadow:inset 0 1px #fff8,0 0 12px #ffcc4e50!important}
+.arena:has(#overlay[data-mode="intro"]) #onlineBtn{background:linear-gradient(125deg,#157f78,#19546c 48%,#28366e)!important;color:#e3ffff!important;border-color:#53fff1!important;box-shadow:inset 0 1px #fff8,0 0 13px #28e5ff50!important}
+.arena:has(#overlay[data-mode="intro"]) #installAppBtn{background:linear-gradient(125deg,#5d3a96,#33305f 50%,#1d263a)!important;color:#f6edff!important;border-color:#c082ff!important}
+.arena:has(#overlay[data-mode="intro"]) #go:hover,.arena:has(#overlay[data-mode="intro"]) #settingsBtn:hover,.arena:has(#overlay[data-mode="intro"]) #vipBtn:hover,.arena:has(#overlay[data-mode="intro"]) #onlineBtn:hover{filter:brightness(1.22)!important;transform:translateY(-2px)}
+/* Fighter select: fire-colored player, neon-violet CPU, acid yellow selected roster. */
+.arena:has(#overlay[data-mode="select"]) .overlay{background:radial-gradient(ellipse at 12% 20%,#602221 0,transparent 38%),radial-gradient(ellipse at 88% 14%,#3b1b72 0,transparent 42%),radial-gradient(ellipse at 50% 105%,#07515a 0,transparent 45%),#080811!important}
+.select-player{border:1px solid #8d56b0!important;background:linear-gradient(145deg,#21152d,#0c0c14 73%)!important;box-shadow:0 7px 23px #000c,inset 0 0 22px #ad49ff1c!important}
+.select-player-one{border-left-color:var(--ultra-orange)!important;background:linear-gradient(125deg,#662820d1,#21101af1 52%,#11111bf2 85%)!important}
+.select-player-cpu{border-right-color:var(--ultra-cyan)!important;background:linear-gradient(235deg,#23486bd1,#21102cf1 52%,#11111bf2 85%)!important}
+.select-side-kicker{color:#fff!important;text-shadow:0 1px 5px #000,0 0 10px #cb61ff77!important}.select-side-kicker small{color:#ddc9f2!important}
+.select-art{background:radial-gradient(ellipse at 50% 80%,#ff7b2440,#a32fff18 46%,transparent 76%)!important}
+.select-player-cpu .select-art{background:radial-gradient(ellipse at 50% 76%,#28e5ff3a,#7942ff21 48%,transparent 77%)!important}
+.select-nameplate{background:linear-gradient(90deg,#09080f,#2b1424f5 47%,#121521f6)!important;border-top:1px solid #b56bec!important;box-shadow:0 -4px 17px #0008!important}
+.select-nameplate i{border-color:#fff!important;box-shadow:0 0 10px currentColor,0 0 17px #fff4!important}
+.select-nameplate b{background:linear-gradient(135deg,#6c3194,#272044)!important;border-color:#d59aff!important}
+.select-player-one .select-nameplate b{background:linear-gradient(135deg,#ed4b28,#8d1a54)!important;border-color:#ffc164!important}
+.select-player-cpu .select-nameplate b{background:linear-gradient(135deg,#078c9d,#5632a2)!important;border-color:#5af1ff!important}
+.selection-versus:before{background:linear-gradient(180deg,transparent,#4b1835ee 22%,#142138f7 52%,#17504ff2 80%,transparent)!important;filter:drop-shadow(0 0 8px #a541ff45)}
+.selection-versus span{color:#fff!important;text-shadow:0 0 8px #f6d0ff,0 0 18px #bd45ff,2px 3px #151021!important}
+.selection-versus i{height:3px!important;background:linear-gradient(90deg,var(--ultra-orange),var(--ultra-pink),var(--ultra-purple),var(--ultra-cyan),var(--ultra-lime))!important;box-shadow:0 0 13px #b64aff!important}
+.select-cpu-art{background:radial-gradient(ellipse at 50% 65%,#28e5ff55,#a349ff24 43%,transparent 75%)!important}
+.select-cpu-art:before{border-color:#4bf2ffc4!important;box-shadow:0 0 27px #28e5ff6b,inset 0 0 24px #a349ff39!important}
+.select-cpu-art span{color:#fff!important;text-shadow:0 0 12px #28e5ff,0 0 27px #a349ff!important}
+.arena:has(#overlay[data-mode="select"]) #roster{border-color:#aa54d388!important;border-top-color:#52e8ff!important;background:linear-gradient(180deg,#171024ed,#080910f7)!important;box-shadow:0 5px 18px #000b,inset 0 0 22px #a349ff18!important}
+.arena:has(#overlay[data-mode="select"]) #roster legend{color:#e8c4ff!important}
+.arena:has(#overlay[data-mode="select"]) .slots label{border-color:#62466e!important;background:linear-gradient(145deg,#35233e,#11121b)!important;color:#fff!important}
+.arena:has(#overlay[data-mode="select"]) .slots label:hover{border-color:#e672ff!important;background:linear-gradient(145deg,#62305e,#182336)!important;box-shadow:0 0 12px #d541ff58!important}
+.arena:has(#overlay[data-mode="select"]) .slots label:has(:checked){border-color:var(--ultra-lime)!important;background:linear-gradient(145deg,#435523,#44222d 50%,#1c1025)!important;box-shadow:0 0 0 1px #fff6,0 0 16px #bdff3990,inset 0 0 13px #d5ff382f!important}
+.arena:has(#overlay[data-mode="select"]) .slots label:has(:checked):after{background:linear-gradient(100deg,#c22a51,#852eb0)!important;color:#fff!important}
+.arena:has(#overlay[data-mode="select"]) #go,.arena:has(#overlay[data-mode="select"]) #choose,.arena:has(#overlay[data-mode="select"]) #shopBtn,.arena:has(#overlay[data-mode="select"]) #settingsBtn{clip-path:polygon(7px 0,100% 0,100% calc(100% - 7px),calc(100% - 7px) 100%,0 100%,0 7px)!important;border-radius:0!important;box-shadow:inset 0 -3px #0005,0 0 13px #a349ff38!important;text-shadow:0 1px 3px #000a!important}
+.arena:has(#overlay[data-mode="select"]) #shopBtn{border-color:#ffc052!important;background:linear-gradient(125deg,#80502a,#44223b 55%,#241926)!important;color:#fff0c1!important}
+.arena:has(#overlay[data-mode="select"]) #settingsBtn{border-color:#6dcbff!important;background:linear-gradient(125deg,#254b65,#282653 58%,#171523)!important;color:#e5faff!important}
+.arena:has(#overlay[data-mode="select"]) #go{border:1px solid #ffb55d!important;background:linear-gradient(110deg,#ff941e,#fa354c 46%,#b42491)!important;color:white!important;box-shadow:inset 0 1px #fff8,0 0 15px #ff493d66!important}
+.arena:has(#overlay[data-mode="select"]) #choose{border-color:#bd86f9!important;background:linear-gradient(120deg,#7040a2,#333176 58%,#183e50)!important;color:#fff!important}
+/* Shop tiers: common power is cyan/green; stronger VIP gear glows orange/pink. */
+.arena:has(#overlay[data-mode="shop"]) #overlay{background:radial-gradient(ellipse at 5% 7%,#39215c99,transparent 38%),radial-gradient(ellipse at 96% 6%,#65301b99,transparent 36%),#07080ddf!important}
+.arena:has(#overlay[data-mode="shop"]) #overlay>div{border:1px solid transparent!important;border-image:linear-gradient(110deg,#28e5ff,#974cff,#ff4aa7,#ff9d36,#c9ff39) 1!important;background:linear-gradient(145deg,#181323f8,#10131af8 55%,#21131bf8)!important;box-shadow:0 0 0 2px #08070d,0 10px 30px #000c,0 0 22px #a349ff25!important}
+.arena:has(#overlay[data-mode="shop"]) #shopPanel{border-color:#664180!important;background:linear-gradient(145deg,#100e18,#15121d 54%,#0e1419)!important}
+.arena:has(#overlay[data-mode="shop"]) #shopHeading{color:#e3c8ff!important;text-shadow:0 0 12px #a349ff55!important;border-image:linear-gradient(90deg,#28e5ff,#a349ff,#ff7b24) 1!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-new-items>h3{color:#89f5ff!important;border-color:#38cce388!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-item{border:1px solid #633b78!important;border-radius:2px!important;background:linear-gradient(145deg,#21172a,#13141d 58%,#19131b)!important;box-shadow:inset 0 1px #fff2,0 3px 8px #000a!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-item h3{color:#f0dcff!important;text-shadow:0 0 9px #9e46ff3a!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-item .shop-price{color:#bdff61!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-item .shop-effect-status{color:#5ff7e8!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-item button,.arena:has(#overlay[data-mode="shop"]) #choose{clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px)!important;border-color:#57deed!important;border-radius:0!important;background:linear-gradient(115deg,#146d75,#3d3280 58%,#662245)!important;color:#fff!important;box-shadow:inset 0 1px #fff5,0 0 10px #29d9e933!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-item.vip-premium-item{border-color:#ff7951!important;background:linear-gradient(145deg,#45211f,#291724 48%,#15131c)!important;box-shadow:inset 0 1px #fff3,0 0 13px #ff542b24!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-item.vip-premium-item h3{color:#ffbc72!important;text-shadow:0 0 10px #ff5a3b66!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-item.vip-premium-item .shop-price{color:#ffe078!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-item.vip-premium-item button{border-color:#ffb24d!important;background:linear-gradient(115deg,#a84724,#9d1d52 57%,#5c247a)!important;box-shadow:inset 0 1px #fff7,0 0 12px #ff613d55!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-vip-items{border-color:#dfad54!important;background:linear-gradient(145deg,#33281f,#1d1420 50%,#12141c)!important;box-shadow:inset 0 1px #fff2,0 0 12px #ffc6521c!important}
+.arena:has(#overlay[data-mode="shop"]) .shop-vip-items>h3{color:#ffe38e!important}
+/* Active HUD and touch controller get neon accents, while leaving all authored fighter art untouched. */
+.side{--meter:#c9ff39!important;background:#17101c!important;border-bottom-color:#c9ff39!important;filter:drop-shadow(0 0 6px #b9ff3a32)}
+.side:last-child{--meter:#ff4ca8!important;border-bottom-color:#ff4ca8!important}
+.side::before,.side:last-child::before{background:linear-gradient(120deg,#0b101af7,#26132bf7 44%,#101b22f7)!important;border-color:#7d4d99!important}
+.bar{background:#211629!important;box-shadow:inset 0 0 0 1px #c354ff77,0 0 7px #a349ff33!important}
+.bar i{filter:saturate(1.25) drop-shadow(0 0 5px currentColor)}
+.touch .stick{border:2px solid #a349ff!important;background:radial-gradient(circle,#14121e 43%,#4e2d70 46%,#183a49 52%,#0b0b13 75%)!important;box-shadow:0 0 14px #a349ff45,inset 0 0 12px #000d!important}
+.touch .nub{border-color:#7df5ff!important;background:linear-gradient(145deg,#248ca1,#4c337d 58%,#22162d)!important;box-shadow:0 0 12px #28e5ff55,0 3px 8px #000c!important}
+.touch .face button{border-color:#c47cff!important;background:linear-gradient(135deg,#7046a3,#28335f 58%,#17536a)!important;color:#fff!important;box-shadow:inset 0 1px #fff8,0 0 9px #a349ff45,0 3px 7px #000b!important;text-shadow:0 1px 3px #000}
+.touch .face button:active,.touch .face button.pressed{background:linear-gradient(135deg,#d7ff4b,#ff8b26 52%,#ff356f)!important;color:#1b0f21!important;box-shadow:0 0 15px #c9ff39aa!important}
+#versionIndicator{border-image:linear-gradient(90deg,#28e5ff,#a349ff,#ff7b24) 1!important;background:#100c19ee!important;color:#f2dcff!important;box-shadow:0 0 10px #a349ff38!important}
+@media(prefers-reduced-motion:no-preference){.arena:has(#overlay[data-mode="select"]) .slots label:has(:checked){animation:ultra-selected-pulse 2.4s ease-in-out infinite alternate}.arena:has(#overlay[data-mode="intro"]) #go{animation:ultra-launch-pulse 2.1s ease-in-out infinite alternate}}
+@keyframes ultra-selected-pulse{from{filter:saturate(1)}to{filter:saturate(1.35) brightness(1.12)}}
+@keyframes ultra-launch-pulse{from{box-shadow:inset 0 1px #fff8,0 0 10px #ff493d44!important}to{box-shadow:inset 0 1px #fff8,0 0 20px #ff493d99,0 0 24px #a349ff55!important}}
+@media(prefers-reduced-motion:reduce){.arena:has(#overlay[data-mode="select"]) .slots label,.arena:has(#overlay[data-mode="intro"]) #go{animation:none!important}}
+</style>
 </head>
 <body>
 <audio id="battleTheme" src="./battle-theme-original.mp3" preload="auto" loop hidden aria-hidden="true"></audio>
