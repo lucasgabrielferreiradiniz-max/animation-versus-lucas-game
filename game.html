@@ -765,6 +765,10 @@ header{border-bottom:1px solid #a349ff66!important}header strong{color:#fff!impo
 @keyframes ultra-launch-pulse{from{box-shadow:inset 0 1px #fff8,0 0 10px #ff493d44!important}to{box-shadow:inset 0 1px #fff8,0 0 20px #ff493d99,0 0 24px #a349ff55!important}}
 @media(prefers-reduced-motion:reduce){.arena:has(#overlay[data-mode="select"]) .slots label,.arena:has(#overlay[data-mode="intro"]) #go{animation:none!important}}
 </style>
+<style id="avf-character-icon-aspect-fix">
+/* Keep every character tile portrait at the actual 32:36 SVG viewBox ratio. */
+.arena:has(#overlay[data-mode="select"]) #roster .slots label>svg{display:block!important;box-sizing:content-box!important;width:clamp(20px,3.2vw,30px)!important;height:clamp(22.5px,3.6vw,33.75px)!important;min-width:0!important;min-height:0!important;max-width:70%!important;max-height:calc(100% - 18px)!important;aspect-ratio:32/36!important;object-fit:contain!important;object-position:center!important;flex:0 0 auto!important;align-self:center!important;transform:none!important}
+</style>
 </head>
 <body>
 <audio id="battleTheme" src="./battle-theme-original.mp3" preload="auto" loop hidden aria-hidden="true"></audio>
