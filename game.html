@@ -769,11 +769,26 @@ header{border-bottom:1px solid #a349ff66!important}header strong{color:#fff!impo
 /* Keep every character tile portrait at the actual 32:36 SVG viewBox ratio. */
 .arena:has(#overlay[data-mode="select"]) #roster .slots label>svg{display:block!important;box-sizing:content-box!important;width:clamp(20px,3.2vw,30px)!important;height:clamp(22.5px,3.6vw,33.75px)!important;min-width:0!important;min-height:0!important;max-width:70%!important;max-height:calc(100% - 18px)!important;aspect-ratio:32/36!important;object-fit:contain!important;object-position:center!important;flex:0 0 auto!important;align-self:center!important;transform:none!important}
 </style>
+<style id="avf-black-friday-neon-logo">
+.game-logo-content{border:1px solid transparent!important;border-image:linear-gradient(115deg,#26f5ff,#ac45ff,#ff3ba7,#ff9126,#c9ff39) 1!important;background:linear-gradient(145deg,#13121ff5,#151022f7 55%,#21101df7)!important;box-shadow:0 0 0 2px #080812,0 0 26px #a349ff55,0 0 38px #28e5ff27,0 12px 44px #000c,inset 0 0 24px #ad49ff20!important}
+.game-logo-title{margin-bottom:clamp(12px,3vh,25px)!important;filter:drop-shadow(0 0 12px #a349ff55)!important}
+.game-logo-title span{color:#d9faff!important;text-shadow:0 0 9px #28e5ff,2px 3px #252c3a!important}
+.game-logo-title strong{color:#ffb25d!important;-webkit-text-stroke:1px #fff0d3!important;text-shadow:0 0 8px #ff7b24,0 0 18px #ff3ba7,3px 4px #863719,6px 8px #100b13!important}
+.bf-neon-tag{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,18px);width:max-content;max-width:100%;margin:0 auto clamp(16px,4vh,30px);padding:clamp(7px,1.5vh,12px) clamp(12px,3vw,25px);overflow:hidden;transform:skew(-7deg);border:1px solid #fff7;border-bottom:3px solid #160d24;background:linear-gradient(110deg,#0d7a84,#57229c 37%,#a61e70 67%,#9f4b12);box-shadow:0 0 10px #28e5ff77,0 0 22px #a349ff77,0 0 30px #ff3ba744,inset 0 1px #fff8;color:white;font-size:clamp(14px,3.4vw,25px);font-weight:1000;line-height:1;letter-spacing:clamp(.08em,.55vw,.18em);text-shadow:0 1px 3px #070711,0 0 9px #fff9;white-space:nowrap}
+.bf-neon-tag:before{content:"";position:absolute;z-index:-1;inset:-60% auto -60% -35%;width:24%;transform:rotate(20deg);background:linear-gradient(90deg,transparent,#ffffff99,transparent);animation:bf-neon-sweep 3.2s ease-in-out infinite}
+.bf-neon-tag span{color:#e6fdff;text-shadow:0 0 8px #28e5ff,0 0 15px #28e5ff}
+.bf-neon-tag b{color:#e7ff71;font-size:1.16em;font-style:italic;text-shadow:0 0 7px #c9ff39,0 0 15px #b1ff39,2px 2px #30183c}
+.game-logo-content>p{color:#f8edff!important;text-shadow:0 0 8px #a349ff88,0 2px 3px #000!important}
+.game-loading-progress{border-color:#ce92ff!important;background:#10111b!important;box-shadow:0 0 10px #a349ff66!important}
+.game-loading-progress i{background:linear-gradient(90deg,#28e5ff,#a349ff,#ff3ba7,#ff9126,#c9ff39)!important;box-shadow:0 0 10px #a349ffbb!important}
+@keyframes bf-neon-sweep{0%,35%{left:-40%}70%,100%{left:125%}}
+@media(prefers-reduced-motion:reduce){.bf-neon-tag:before{animation:none!important;left:35%!important}.game-loading-dots i{animation:none!important;opacity:1!important}}
+</style>
 </head>
 <body>
 <audio id="battleTheme" src="./battle-theme-original.mp3" preload="auto" loop hidden aria-hidden="true"></audio>
 <div id="splash" role="img" aria-label="Tela de abertura Radical Mobile"><img class="splash-screen-image" src="./covers/radical-mobile-opening.jpg" alt=""></div>
-<div id="gameLogoIntro" class="game-logo-intro" role="status" aria-label="Baixando recursos, aguarde"><img class="game-logo-backdrop" alt=""><div class="game-logo-content"><div class="game-logo-title"><span>ANIMATION</span><strong>VERSUS FÃ</strong></div><p>Baixando recursos, aguarde<span class="game-loading-dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p><div class="game-loading-progress" role="progressbar" aria-label="Progresso do carregamento"><i></i></div></div></div>
+<div id="gameLogoIntro" class="game-logo-intro" role="status" aria-label="Baixando recursos, aguarde"><img class="game-logo-backdrop" alt=""><div class="game-logo-content"><div class="game-logo-title"><span>ANIMATION</span><strong>VERSUS FÃ</strong></div><div class="bf-neon-tag" aria-label="Black Friday Neon"><span>BLACK FRIDAY</span><b>NEON</b></div><p>Baixando recursos, aguarde<span class="game-loading-dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p><div class="game-loading-progress" role="progressbar" aria-label="Progresso do carregamento"><i></i></div></div></div>
 <section id="loginGate" hidden aria-labelledby="loginGateTitle" aria-describedby="loginGateSubtitle">
 <div class="login-gate-panel">
 <h1 class="login-gate-logo" id="loginGateTitle"><span>ANIMATION</span><strong>VERSUS FÃ</strong></h1>
